@@ -1,6 +1,6 @@
 My name is **Marwan Sobhy Mohamed**. I study Computer Science at Ain Shams University and expect to graduate in July 2027. My main interests are **backend development and machine learning**, especially the step between training a model and making its predictions available in an application.
 
-**Contact** · [marwansobhy37@gmail.com](mailto:marwansobhy37@gmail.com) · [+20 101 026 6849](tel:+201010266849) · [LinkedIn](https://www.linkedin.com/in/marwan-sobhy-502430371/) · [GitHub](https://github.com/Marwansobhy1911) · Badr City, Cairo, Egypt
+**Contact** · [marwansobhy37@gmail.com](mailto:marwansobhy37@gmail.com)  · [LinkedIn](https://www.linkedin.com/in/marwan-sobhy-502430371/) · [GitHub](https://github.com/Marwansobhy1911) · Badr City, Cairo, Egypt
 
 ## Heart Disease Prediction
 
